@@ -1,8 +1,9 @@
 # Movie Recommendation Engine
 
 ## Streamlit App
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://movie-recommendation-engine-efetrnct3ba47q8hbbqt3c.streamlit.app/)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://spamdetection-fnq5gahqiska7qr8nrqbpy.streamlit.app/](https://movie-recommendation-engine-efetrnct3ba47q8hbbqt3c.streamlit.app/)
+**Live App:** [https://movie-recommendation-engine-efetrnct3ba47q8hbbqt3c.streamlit.app/](https://movie-recommendation-engine-efetrnct3ba47q8hbbqt3c.streamlit.app/)
 ## About
 
 An end-to-end movie recommendation system built with Python using the MovieLens Latest Small dataset, exploring Content-Based Filtering, Collaborative Filtering (`TruncatedSVD`), Hybrid weighting, offline ranking/rating evaluation, and an interactive Streamlit interface.
